@@ -1,0 +1,114 @@
+body
+ {
+    background-color: rgb(25,25,25);
+    color:white;
+    
+    font-family: Arial;
+    
+}
+.T1
+{
+    font-size:30px;
+    font-weight:bold;
+}
+.imq
+{
+    height:50px;
+}
+.move-btn
+{
+    background-color: transparent;
+    border-color:white;
+    border-radius:60px;
+    height:120px;
+    width:120px;
+    border: 3px solid white;
+    margin-right:10px;
+    cursor:pointer;
+}
+
+.B{
+    font-size: 25px;
+    font-weight: bold;
+}
+.A
+{
+    margin-top:60px;
+}
+.resc
+{
+    border:none;
+    padding: 8px 15px;
+    background-color: white;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+
+.AB
+{
+    margin-top:50px;
+}
+.AC{
+    margin-top:50px;
+}
+.aw
+{
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+.btn1
+{
+    border:none;
+    border-radius:20px;
+    padding-top:10px;
+    padding-bottom:10px;
+    padding-right:15px;
+    padding-left:15px;
+    font-size:15px;
+    font-weight:bold;
+    background-color: black;
+    color:white;
+}
+.btn2
+{
+    
+    background-color: rgba(240,240,240);
+    color:rgb(0, 0, 0);  
+}
+.AC{
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    font-size:15px;
+}
+.In
+{
+    padding-left:10px;
+    padding-top:10px;
+    padding-bottom:10px;
+    width:200px;
+}
+.ACB
+{
+    
+    padding-left:10px;
+    padding-top:10px;
+    padding-bottom:10px;
+    padding-right:10px;
+    width:100px;
+    color:white;
+    background-color: green;
+    border:none;
+    font-size: 17px;
+}
+
+
+.Auto
+{
+    padding-top:10px;
+    padding-bottom:10px;
+    padding-right:10px;
+    padding-left:10px;
+    font-family: Arial, Helvetica, sans-serif;
+    cursor: pointer;
+    border: none;
+    height:33px;
+}

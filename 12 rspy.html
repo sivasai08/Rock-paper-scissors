@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Rock Paper Scissors</title>
+    <link rel="stylesheet" href="12rspy.css">
+</head>
+<body>
+    
+
+    <div class="container">
+    <p class="T1">Rock Paper Scissors</p>
+
+    <button
+    
+    class="move-btn js-rock-btn"
+    ><img src="imgs/rock-emoji.png" class="imq"></button>
+
+
+    <button
+    class="move-btn js-paper-btn"
+    ><img src="imgs/paper-emoji.png" class="imq"></button>
+    
+    <button
+  
+    class="move-btn js-scissors-btn"
+    ><img src="imgs/scissors-emoji.png" class="imq"></button>
+
+    <p class="B"></p>
+    <p class="C">
+        You
+        <img src="imgs/rock-emoji.png" class="imq">
+        <img src="imgs/paper-emoji.png" class="imq">
+       
+        Computer
+    </p>
+
+    <p class="A"></p>
+
+
+    <button
+    class="resc"
+    onclick="
+    scup();
+    localStorage.removeItem('score');
+    upsd();
+    "
+
+    >
+        Reset Score
+    </button>
+    <button class="Auto"
+    onclick="autoplay();"
+    >Auto Play</button>
+    
+    
+
+
+<script src="12rspy.js">
+
+    
+    
+</script>
+    </div>
+</body>
+
+</html>
